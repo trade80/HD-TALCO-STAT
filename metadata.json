@@ -1,0 +1,7 @@
+{
+  "name": "HD TALCO-STAT",
+  "description": "Plataforma de investimento com Inteligência Artificial IA automático, tarefas diárias e gestão de ativos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
